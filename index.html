@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dra. Diana — Cirugía Maxilofacial</title>
+  <meta name="description" content="Especialista en cirugía maxilofacial. Transforma tu sonrisa y calidad de vida con procedimientos seguros y resultados naturales." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- BARRA FLOTANTE WHATSAPP -->
+  <a href="https://wa.me/573001234567?text=Hola%20Dra.%20Diana%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta"
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.845L0 24l6.335-1.508A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.003-1.371l-.358-.213-3.758.894.952-3.653-.235-.374A9.785 9.785 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+    </svg>
+    <span>Agendar consulta</span>
+  </a>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">Dra. Diana</a>
+      <ul class="nav-links">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#testimonios">Resultados</a></li>
+        <li><a href="#contacto" class="nav-cta">Agendar</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menú" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul class="nav-mobile" id="navMobile">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#testimonios">Resultados</a></li>
+      <li><a href="#contacto">Agendar consulta</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Cirugía Maxilofacial Especializada</p>
+      <h1 class="hero-title">Tu sonrisa,<br /><em>tu mejor versión</em></h1>
+      <p class="hero-subtitle">
+        Procedimientos maxilofaciales con precisión quirúrgica y resultados que transforman vidas.
+        Más de <strong>800 pacientes satisfechos</strong> respaldan cada cirugía.
+      </p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn btn-primary">Agendar consulta gratuita</a>
+        <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item">
+          <span class="trust-num">800+</span>
+          <span class="trust-label">Pacientes</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-num">12</span>
+          <span class="trust-label">Años de experiencia</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-num">98%</span>
+          <span class="trust-label">Satisfacción</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-img-frame">
+        <div class="hero-img-placeholder">
+          <!-- Reemplaza con: <img src="foto-dra-diana.jpg" alt="Dra. Diana" /> -->
+          <div class="img-placeholder-inner">
+            <svg viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="28" r="16" fill="#c9a96e" opacity="0.3"/>
+              <ellipse cx="40" cy="62" rx="24" ry="16" fill="#c9a96e" opacity="0.2"/>
+            </svg>
+            <p>Foto Dra. Diana</p>
+          </div>
+        </div>
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <span>Especialista certificada</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEMA → SOLUCIÓN -->
+  <section class="pain-solution">
+    <div class="container">
+      <div class="pain-grid">
+        <div class="pain-col">
+          <h2>¿Te identificas<br/>con alguna de estas situaciones?</h2>
+          <ul class="pain-list">
+            <li>
+              <span class="pain-icon">😔</span>
+              <span>Inseguridad por la apariencia de tu mandíbula o mordida</span>
+            </li>
+            <li>
+              <span class="pain-icon">😣</span>
+              <span>Dolor crónico en la articulación temporomandibular (ATM)</span>
+            </li>
+            <li>
+              <span class="pain-icon">😰</span>
+              <span>Dificultad para masticar, hablar o respirar correctamente</span>
+            </li>
+            <li>
+              <span class="pain-icon">😟</span>
+              <span>Trauma facial o problema estético que afecta tu autoestima</span>
+            </li>
+            <li>
+              <span class="pain-icon">🦷</span>
+              <span>Necesitas extracciones o implantes complejos</span>
+            </li>
+          </ul>
+        </div>
+        <div class="solution-col">
+          <p class="solution-eyebrow">La solución está aquí</p>
+          <p class="solution-text">
+            La cirugía maxilofacial combina medicina, odontología y estética para resolver problemas
+            que afectan tu calidad de vida. Con la Dra. Diana obtienes un diagnóstico preciso,
+            un plan personalizado y un acompañamiento completo antes, durante y después del procedimiento.
+          </p>
+          <a href="#contacto" class="btn btn-primary">Quiero mi consulta inicial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Lo que ofrezco</p>
+        <h2>Servicios especializados</h2>
+        <p class="section-desc">Cada procedimiento está diseñado para lograr el mejor resultado clínico y estético posible.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🦷</div>
+          <h3>Cirugía Ortognática</h3>
+          <p>Corrección de deformidades óseas de mandíbula y maxilar para mejorar función y estética facial.</p>
+          <a href="#contacto" class="service-link">Saber más →</a>
+        </div>
+        <div class="service-card service-card--featured">
+          <div class="service-badge-card">Más solicitado</div>
+          <div class="service-icon">✨</div>
+          <h3>Estética Facial</h3>
+          <p>Mentoplastia, rinoplastia ósea y procedimientos de contorno facial con enfoque en armonía natural.</p>
+          <a href="#contacto" class="service-link">Saber más →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🦴</div>
+          <h3>Implantes Dentales</h3>
+          <p>Implantes osseointegrados con técnica de mínima invasión y alta tasa de éxito a largo plazo.</p>
+          <a href="#contacto" class="service-link">Saber más →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚡</div>
+          <h3>Patología ATM</h3>
+          <p>Diagnóstico y tratamiento quirúrgico del dolor en articulación temporomandibular.</p>
+          <a href="#contacto" class="service-link">Saber más →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🩺</div>
+          <h3>Trauma Facial</h3>
+          <p>Atención y reconstrucción de fracturas faciales con protocolos de recuperación optimizados.</p>
+          <a href="#contacto" class="service-link">Saber más →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💉</div>
+          <h3>Cirugía de Terceros Molares</h3>
+          <p>Extracción de muelas del juicio incluidas con sedación y mínimo tiempo de recuperación.</p>
+          <a href="#contacto" class="service-link">Saber más →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="about" id="sobre-mi">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="about-img-frame">
+            <div class="img-placeholder-inner about-placeholder">
+              <svg viewBox="0 0 80 80" fill="none">
+                <circle cx="40" cy="28" r="16" fill="#c9a96e" opacity="0.3"/>
+                <ellipse cx="40" cy="62" rx="24" ry="16" fill="#c9a96e" opacity="0.2"/>
+              </svg>
+              <p>Foto consultorio / Dra. Diana</p>
+            </div>
+          </div>
+          <div class="about-credentials">
+            <div class="credential">
+              <span class="credential-icon">🎓</span>
+              <div>
+                <strong>Especialista en Cirugía Maxilofacial</strong>
+                <span>Universidad X — 2013</span>
+              </div>
+            </div>
+            <div class="credential">
+              <span class="credential-icon">🏥</span>
+              <div>
+                <strong>Fellowship Internacional</strong>
+                <span>Hospital Y, España — 2015</span>
+              </div>
+            </div>
+            <div class="credential">
+              <span class="credential-icon">📋</span>
+              <div>
+                <strong>Registro profesional activo</strong>
+                <span>Secretaría de Salud</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-eyebrow">Sobre mí</p>
+          <h2>Más de una década<br/>transformando vidas</h2>
+          <p>
+            Soy cirujana maxilofacial con más de 12 años de experiencia clínica. Mi enfoque combina
+            la precisión técnica con una atención genuinamente humana — porque sé que una cirugía
+            no es solo un procedimiento, es un cambio de vida.
+          </p>
+          <p>
+            Cada paciente recibe un diagnóstico personalizado y un plan de tratamiento que va
+            más allá del procedimiento: te acompaño en cada etapa para que tengas total claridad,
+            confianza y los mejores resultados posibles.
+          </p>
+          <div class="about-values">
+            <div class="value-item">
+              <span>🎯</span>
+              <span>Diagnóstico preciso</span>
+            </div>
+            <div class="value-item">
+              <span>🤝</span>
+              <span>Atención personalizada</span>
+            </div>
+            <div class="value-item">
+              <span>✅</span>
+              <span>Seguimiento post-op</span>
+            </div>
+            <div class="value-item">
+              <span>🔬</span>
+              <span>Tecnología de punta</span>
+            </div>
+          </div>
+          <a href="#contacto" class="btn btn-primary">Conoce mi metodología</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="process">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">¿Cómo funciona?</p>
+        <h2>Tu camino hacia el resultado</h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <h3>Consulta inicial</h3>
+          <p>Evaluación completa, diagnóstico por imagen y plan de tratamiento personalizado sin compromiso.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-num">02</div>
+          <h3>Plan quirúrgico</h3>
+          <p>Te explico cada detalle del procedimiento, tiempos de recuperación y resultado esperado.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-num">03</div>
+          <h3>Procedimiento</h3>
+          <p>Cirugía con los más altos estándares de seguridad y tecnología de última generación.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-num">04</div>
+          <h3>Seguimiento total</h3>
+          <p>Acompañamiento continuo en tu recuperación hasta que el resultado sea el esperado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="testimonials" id="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Resultados reales</p>
+        <h2>Lo que dicen mis pacientes</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"La Dra. Diana cambió mi vida. Llevaba años con dolor en la mandíbula y después de la cirugía ATM
+          finalmente puedo comer y dormir sin molestias. El proceso fue claro desde el primer día."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div>
+              <strong>María C.</strong>
+              <span>Cirugía ATM — Bogotá</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="stars">★★★★★</div>
+          <p>"Me hice la cirugía ortognática después de años pensándolo. El miedo desapareció desde la primera
+          consulta. La Dra. Diana es muy profesional y humana. El resultado superó todas mis expectativas."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">J</div>
+            <div>
+              <strong>Juan P.</strong>
+              <span>Cirugía Ortognática — Medellín</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Tres implantes en una sola sesión, con mínimo tiempo de recuperación. El equipo es increíble
+          y la Dra. Diana te explica todo con mucha paciencia. Totalmente recomendada."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <strong>Andrea R.</strong>
+              <span>Implantes Dentales — Cali</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials-cta">
+        <a href="https://wa.me/573001234567?text=Hola%20Dra.%20Diana%2C%20quiero%20saber%20m%C3%A1s%20sobre%20los%20resultados"
+           class="btn btn-ghost" target="_blank" rel="noopener">
+          Ver más casos →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container faq-container">
+      <div class="section-header">
+        <p class="section-eyebrow">Preguntas frecuentes</p>
+        <h2>Resuelve tus dudas</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Cuánto tiempo dura la recuperación de una cirugía maxilofacial?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Depende del procedimiento. Las extracciones simples tienen recuperación de 3-5 días.
+            La cirugía ortognática puede requerir 4-6 semanas para actividades normales y hasta
+            6 meses para el resultado final. Te doy un plan detallado en la consulta inicial.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Qué incluye la primera consulta?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Evaluación clínica completa, revisión de imágenes diagnósticas si las tienes,
+            diagnóstico preliminar y plan de tratamiento personalizado. Puedes llegar con todas
+            tus preguntas — tomamos el tiempo necesario.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Las cirugías tienen financiamiento disponible?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí, trabajamos con opciones de financiamiento y te orientamos sobre coberturas
+            de seguros médicos o EPS según el diagnóstico. Lo revisamos en detalle durante la consulta.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿En qué ciudad o clínica opera la Dra. Diana?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Las consultas y cirugías se realizan en [Ciudad]. Las cirugías mayores se programan
+            en clínicas con los más altos estándares de acreditación. Contáctame para coordinar
+            tu cita según tu ubicación.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Puedo agendar una videoconsulta?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí, ofrezco consultas virtuales para una primera evaluación, revisión de casos
+            de otras ciudades y seguimiento post-operatorio. Escríbeme por WhatsApp para coordinar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO / CTA FINAL -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-content">
+          <p class="section-eyebrow">Próximo paso</p>
+          <h2>Agenda tu consulta<br/>de valoración</h2>
+          <p>Sin compromiso. En 30 minutos te doy un diagnóstico claro y un plan personalizado para tu caso.</p>
+          <div class="contact-channels">
+            <a href="https://wa.me/573001234567?text=Hola%20Dra.%20Diana%2C%20quiero%20agendar%20una%20consulta"
+               class="channel-btn channel-btn--whatsapp" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.845L0 24l6.335-1.508A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.003-1.371l-.358-.213-3.758.894.952-3.653-.235-.374A9.785 9.785 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+              </svg>
+              Escribir por WhatsApp
+            </a>
+            <a href="tel:+573001234567" class="channel-btn channel-btn--phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 13.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 2.5h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 10.09a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+              </svg>
+              Llamar ahora
+            </a>
+            <a href="https://instagram.com/dradiana" class="channel-btn channel-btn--instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+              Ver Instagram
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Solicitar información</h3>
+            <div class="form-group">
+              <label for="name">Nombre completo</label>
+              <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">WhatsApp / Teléfono</label>
+              <input type="tel" id="phone" name="phone" placeholder="+57 300 000 0000" required />
+            </div>
+            <div class="form-group">
+              <label for="service">¿Qué servicio te interesa?</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Selecciona un servicio</option>
+                <option>Cirugía Ortognática</option>
+                <option>Estética Facial</option>
+                <option>Implantes Dentales</option>
+                <option>Patología ATM</option>
+                <option>Trauma Facial</option>
+                <option>Terceros Molares</option>
+                <option>No sé / quiero orientación</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Cuéntame brevemente tu caso</label>
+              <textarea id="message" name="message" rows="3" placeholder="Describe brevemente qué te gustaría consultar..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Enviar solicitud por WhatsApp
+            </button>
+            <p class="form-note">Te respondo en menos de 24 horas hábiles.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Dra. Diana</strong>
+        <p>Cirugía Maxilofacial Especializada</p>
+        <p class="footer-reg">Reg. profesional: XXXXXXXX</p>
+      </div>
+      <div class="footer-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#testimonios">Resultados</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com/dradiana" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+        <a href="https://wa.me/573001234567" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.845L0 24l6.335-1.508A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.003-1.371l-.358-.213-3.758.894.952-3.653-.235-.374A9.785 9.785 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Dra. Diana — Cirugía Maxilofacial. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
